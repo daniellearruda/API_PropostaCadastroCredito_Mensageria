@@ -1,0 +1,318 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\dev\\backend-challenge\\backend-challenge\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9BBDBFF6-6A8F-4ED4-8D0B-0445932B75B6}|CardService\\CardService.csproj|c:\\dev\\backend-challenge\\backend-challenge\\cardservice\\data\\carddbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BBDBFF6-6A8F-4ED4-8D0B-0445932B75B6}|CardService\\CardService.csproj|solutionrelative:cardservice\\data\\carddbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92803EA2-595F-4807-8901-54ED4A9DC333}|ProposalService\\ProposalService.csproj|c:\\dev\\backend-challenge\\backend-challenge\\proposalservice\\migrations\\20251027171836_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92803EA2-595F-4807-8901-54ED4A9DC333}|ProposalService\\ProposalService.csproj|solutionrelative:proposalservice\\migrations\\20251027171836_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\dev\\backend-challenge\\backend-challenge\\CardService\\Migrations\\20251027172132_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CardService\\Migrations\\20251027172132_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92803EA2-595F-4807-8901-54ED4A9DC333}|ProposalService\\ProposalService.csproj|c:\\dev\\backend-challenge\\backend-challenge\\proposalservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{92803EA2-595F-4807-8901-54ED4A9DC333}|ProposalService\\ProposalService.csproj|solutionrelative:proposalservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92803EA2-595F-4807-8901-54ED4A9DC333}|ProposalService\\ProposalService.csproj|c:\\dev\\backend-challenge\\backend-challenge\\proposalservice\\consumers\\clientcreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92803EA2-595F-4807-8901-54ED4A9DC333}|ProposalService\\ProposalService.csproj|solutionrelative:proposalservice\\consumers\\clientcreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97F35A39-4CD9-4CCA-9C50-FF21C2BFD849}|Itens de Solu\u00E7\u00E3o{97F35A39-4CD9-4CCA-9C50-FF21C2BFD849}|C:\\dev\\backend-challenge\\backend-challenge\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{97F35A39-4CD9-4CCA-9C50-FF21C2BFD849}|Itens de Solu\u00E7\u00E3o{97F35A39-4CD9-4CCA-9C50-FF21C2BFD849}|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9864EAF3-6A75-47D3-A849-8AD044D73370}|ClientService\\ClientService.csproj|c:\\dev\\backend-challenge\\backend-challenge\\clientservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9864EAF3-6A75-47D3-A849-8AD044D73370}|ClientService\\ClientService.csproj|solutionrelative:clientservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9864EAF3-6A75-47D3-A849-8AD044D73370}|ClientService\\ClientService.csproj|c:\\dev\\backend-challenge\\backend-challenge\\clientservice\\controllers\\clientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9864EAF3-6A75-47D3-A849-8AD044D73370}|ClientService\\ClientService.csproj|solutionrelative:clientservice\\controllers\\clientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1526CADC-4B08-40E3-B4BF-14B1CF00EEF5}|ProposalService.Tests\\ProposalService.Tests.csproj|c:\\dev\\backend-challenge\\backend-challenge\\proposalservice.tests\\scoretests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1526CADC-4B08-40E3-B4BF-14B1CF00EEF5}|ProposalService.Tests\\ProposalService.Tests.csproj|solutionrelative:proposalservice.tests\\scoretests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0DA1CF-FD7C-4448-AB91-A095C17E57B6}|Shared.Contracts\\Shared.Contracts.csproj|c:\\dev\\backend-challenge\\backend-challenge\\shared.contracts\\events.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0DA1CF-FD7C-4448-AB91-A095C17E57B6}|Shared.Contracts\\Shared.Contracts.csproj|solutionrelative:shared.contracts\\events.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BBDBFF6-6A8F-4ED4-8D0B-0445932B75B6}|CardService\\CardService.csproj|c:\\dev\\backend-challenge\\backend-challenge\\cardservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9BBDBFF6-6A8F-4ED4-8D0B-0445932B75B6}|CardService\\CardService.csproj|solutionrelative:cardservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BBDBFF6-6A8F-4ED4-8D0B-0445932B75B6}|CardService\\CardService.csproj|c:\\dev\\backend-challenge\\backend-challenge\\cardservice\\controllers\\proposalscoredconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BBDBFF6-6A8F-4ED4-8D0B-0445932B75B6}|CardService\\CardService.csproj|solutionrelative:cardservice\\controllers\\proposalscoredconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BBDBFF6-6A8F-4ED4-8D0B-0445932B75B6}|CardService\\CardService.csproj|c:\\dev\\backend-challenge\\backend-challenge\\cardservice\\data\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BBDBFF6-6A8F-4ED4-8D0B-0445932B75B6}|CardService\\CardService.csproj|solutionrelative:cardservice\\data\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92803EA2-595F-4807-8901-54ED4A9DC333}|ProposalService\\ProposalService.csproj|c:\\dev\\backend-challenge\\backend-challenge\\proposalservice\\data\\proposal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92803EA2-595F-4807-8901-54ED4A9DC333}|ProposalService\\ProposalService.csproj|solutionrelative:proposalservice\\data\\proposal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92803EA2-595F-4807-8901-54ED4A9DC333}|ProposalService\\ProposalService.csproj|c:\\dev\\backend-challenge\\backend-challenge\\proposalservice\\data\\proposaldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92803EA2-595F-4807-8901-54ED4A9DC333}|ProposalService\\ProposalService.csproj|solutionrelative:proposalservice\\data\\proposaldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92803EA2-595F-4807-8901-54ED4A9DC333}|ProposalService\\ProposalService.csproj|c:\\dev\\backend-challenge\\backend-challenge\\proposalservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92803EA2-595F-4807-8901-54ED4A9DC333}|ProposalService\\ProposalService.csproj|solutionrelative:proposalservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20251027172132_InitialCreate.cs",
+              "DocumentMoniker": "C:\\dev\\backend-challenge\\backend-challenge\\CardService\\Migrations\\20251027172132_InitialCreate.cs",
+              "RelativeDocumentMoniker": "CardService\\Migrations\\20251027172132_InitialCreate.cs",
+              "ToolTip": "C:\\dev\\backend-challenge\\backend-challenge\\CardService\\Migrations\\20251027172132_InitialCreate.cs",
+              "RelativeToolTip": "CardService\\Migrations\\20251027172132_InitialCreate.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T17:21:33.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20251027171836_InitialCreate.cs",
+              "DocumentMoniker": "C:\\dev\\backend-challenge\\backend-challenge\\ProposalService\\Migrations\\20251027171836_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ProposalService\\Migrations\\20251027171836_InitialCreate.cs",
+              "ToolTip": "C:\\dev\\backend-challenge\\backend-challenge\\ProposalService\\Migrations\\20251027171836_InitialCreate.cs",
+              "RelativeToolTip": "ProposalService\\Migrations\\20251027171836_InitialCreate.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T17:18:36.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "C:\\dev\\backend-challenge\\backend-challenge\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "C:\\dev\\backend-challenge\\backend-challenge\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2025-10-24T18:06:41.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ScoreTests.cs",
+              "DocumentMoniker": "C:\\dev\\backend-challenge\\backend-challenge\\ProposalService.Tests\\ScoreTests.cs",
+              "RelativeDocumentMoniker": "ProposalService.Tests\\ScoreTests.cs",
+              "ToolTip": "C:\\dev\\backend-challenge\\backend-challenge\\ProposalService.Tests\\ScoreTests.cs",
+              "RelativeToolTip": "ProposalService.Tests\\ScoreTests.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T18:01:58.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Events.cs",
+              "DocumentMoniker": "C:\\dev\\backend-challenge\\backend-challenge\\Shared.Contracts\\Events.cs",
+              "RelativeDocumentMoniker": "Shared.Contracts\\Events.cs",
+              "ToolTip": "C:\\dev\\backend-challenge\\backend-challenge\\Shared.Contracts\\Events.cs",
+              "RelativeToolTip": "Shared.Contracts\\Events.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T17:45:20.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Card.cs",
+              "DocumentMoniker": "C:\\dev\\backend-challenge\\backend-challenge\\CardService\\Data\\Card.cs",
+              "RelativeDocumentMoniker": "CardService\\Data\\Card.cs",
+              "ToolTip": "C:\\dev\\backend-challenge\\backend-challenge\\CardService\\Data\\Card.cs",
+              "RelativeToolTip": "CardService\\Data\\Card.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T17:42:47.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CardDbContext.cs",
+              "DocumentMoniker": "C:\\dev\\backend-challenge\\backend-challenge\\CardService\\Data\\CardDbContext.cs",
+              "RelativeDocumentMoniker": "CardService\\Data\\CardDbContext.cs",
+              "ToolTip": "C:\\dev\\backend-challenge\\backend-challenge\\CardService\\Data\\CardDbContext.cs",
+              "RelativeToolTip": "CardService\\Data\\CardDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T17:42:22.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProposalScoredConsumer.cs",
+              "DocumentMoniker": "C:\\dev\\backend-challenge\\backend-challenge\\CardService\\Controllers\\ProposalScoredConsumer.cs",
+              "RelativeDocumentMoniker": "CardService\\Controllers\\ProposalScoredConsumer.cs",
+              "ToolTip": "C:\\dev\\backend-challenge\\backend-challenge\\CardService\\Controllers\\ProposalScoredConsumer.cs",
+              "RelativeToolTip": "CardService\\Controllers\\ProposalScoredConsumer.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAA1wDUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T17:41:55.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Proposal.cs",
+              "DocumentMoniker": "C:\\dev\\backend-challenge\\backend-challenge\\ProposalService\\Data\\Proposal.cs",
+              "RelativeDocumentMoniker": "ProposalService\\Data\\Proposal.cs",
+              "ToolTip": "C:\\dev\\backend-challenge\\backend-challenge\\ProposalService\\Data\\Proposal.cs",
+              "RelativeToolTip": "ProposalService\\Data\\Proposal.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T17:37:24.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProposalDbContext.cs",
+              "DocumentMoniker": "C:\\dev\\backend-challenge\\backend-challenge\\ProposalService\\Data\\ProposalDbContext.cs",
+              "RelativeDocumentMoniker": "ProposalService\\Data\\ProposalDbContext.cs",
+              "ToolTip": "C:\\dev\\backend-challenge\\backend-challenge\\ProposalService\\Data\\ProposalDbContext.cs",
+              "RelativeToolTip": "ProposalService\\Data\\ProposalDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T17:36:57.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClientCreatedConsumer.cs",
+              "DocumentMoniker": "C:\\dev\\backend-challenge\\backend-challenge\\ProposalService\\Consumers\\ClientCreatedConsumer.cs",
+              "RelativeDocumentMoniker": "ProposalService\\Consumers\\ClientCreatedConsumer.cs",
+              "ToolTip": "C:\\dev\\backend-challenge\\backend-challenge\\ProposalService\\Consumers\\ClientCreatedConsumer.cs",
+              "RelativeToolTip": "ProposalService\\Consumers\\ClientCreatedConsumer.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAAAIwCkAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T17:35:31.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\dev\\backend-challenge\\backend-challenge\\ProposalService\\Program.cs",
+              "RelativeDocumentMoniker": "ProposalService\\Program.cs",
+              "ToolTip": "C:\\dev\\backend-challenge\\backend-challenge\\ProposalService\\Program.cs",
+              "RelativeToolTip": "ProposalService\\Program.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAQwAsAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T17:33:41.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\dev\\backend-challenge\\backend-challenge\\CardService\\appsettings.json",
+              "RelativeDocumentMoniker": "CardService\\appsettings.json",
+              "ToolTip": "C:\\dev\\backend-challenge\\backend-challenge\\CardService\\appsettings.json",
+              "RelativeToolTip": "CardService\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-24T17:25:42.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\dev\\backend-challenge\\backend-challenge\\ProposalService\\appsettings.json",
+              "RelativeDocumentMoniker": "ProposalService\\appsettings.json",
+              "ToolTip": "C:\\dev\\backend-challenge\\backend-challenge\\ProposalService\\appsettings.json",
+              "RelativeToolTip": "ProposalService\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-24T17:25:10.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\dev\\backend-challenge\\backend-challenge\\ClientService\\Program.cs",
+              "RelativeDocumentMoniker": "ClientService\\Program.cs",
+              "ToolTip": "C:\\dev\\backend-challenge\\backend-challenge\\ClientService\\Program.cs",
+              "RelativeToolTip": "ClientService\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T17:19:07.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClientsController.cs",
+              "DocumentMoniker": "C:\\dev\\backend-challenge\\backend-challenge\\ClientService\\Controllers\\ClientsController.cs",
+              "RelativeDocumentMoniker": "ClientService\\Controllers\\ClientsController.cs",
+              "ToolTip": "C:\\dev\\backend-challenge\\backend-challenge\\ClientService\\Controllers\\ClientsController.cs",
+              "RelativeToolTip": "ClientService\\Controllers\\ClientsController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T17:18:02.026Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
